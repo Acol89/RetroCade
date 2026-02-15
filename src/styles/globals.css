@@ -1,0 +1,73 @@
+:root {
+  --bg: #08040f;
+  --bg-accent: #14082a;
+  --card: #170d33;
+  --text: #e8e0ff;
+  --muted: #ab9fcb;
+  --neon-pink: #ff4ecd;
+  --neon-cyan: #39e6ff;
+  --neon-gold: #ffc857;
+  --good: #43ffa1;
+  --danger: #ff5f6d;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #24114f 0%, var(--bg) 44%, #030106 100%);
+  min-height: 100vh;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+}
+
+.glow {
+  border: 1px solid rgba(57, 230, 255, 0.35);
+  box-shadow: 0 0 18px rgba(57, 230, 255, 0.2), inset 0 0 12px rgba(255, 78, 205, 0.08);
+}
+
+.panel {
+  background: linear-gradient(170deg, rgba(35, 16, 71, 0.8), rgba(13, 8, 28, 0.95));
+  border-radius: 18px;
+  padding: 1.1rem;
+}
+
+button {
+  background: linear-gradient(90deg, #ff4ecd, #fd7758);
+  color: #22081f;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button.secondary {
+  background: linear-gradient(90deg, #39e6ff, #9a73ff);
+  color: #0a0930;
+}
+
+input, select {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #3a2f5d;
+  background: #0f0a1f;
+  color: var(--text);
+  padding: 0.6rem 0.75rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
